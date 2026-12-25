@@ -1,4 +1,5 @@
 import React from 'react'
+import Image from 'next/image'
 import Projects from './components/Projects'
 import Techstack from './components/Techstack/Techstack'
 import NoStyleCryptotext from './components/NoStyleCryptotext'
@@ -16,12 +17,12 @@ const HomeClient = () => {
             <h2>|</h2>
             <h2>Founder</h2>
           </div> */}
-          <h3 className="lg:text-xl text-base">CS <a href="https://www.berkeley.edu/" target="_blank" className="text-paleslate underline hover:text-white"><NoStyleCryptotext text={'@UC Berkeley'} /></a>. Undergrad Researcher @ACE Lab. Previously interning <a href="https://www.ycombinator.com/companies/tesseral" target="_blank" className="text-paleslate hover:text-white underline"><NoStyleCryptotext text={'@Tesseral'} /></a>. As seen on:
-            <ul className='list-disc pl-5'>
-              <li><a href="https://www.cnn.com/2025/09/27/tech/sillicon-valley-seniors-ai-course" target="_blank" className="text-paleslate underline hover:text-white"><NoStyleCryptotext text={'CNN'} /></a></li>
-              <li><a href="https://www.nbcbayarea.com/video/news/local/sf-teen-is-helping-other-students-learn-computer-coding/3953420/" target='_blank' className="text-paleslate hover:text-white underline"><NoStyleCryptotext text={'NBC Bay Area'} /></a></li>
-              <li><a href="https://www.ktvu.com/news/teen-teaching-ai-free-grows-program-international-movement" target='_blank' className="text-paleslate hover:text-white underline"><NoStyleCryptotext text={'KTVU Fox'} /></a></li>
-              <li><a href="https://dillerteenawards.org/recipient/jacob-shaul/" target='_blank' className="text-paleslate hover:text-white underline"><NoStyleCryptotext text={'Diller Teen Award Recipient'} /></a></li>
+          <h3 className="lg:text-xl text-base">CS @<span className="media-logo-perspective inline-flex align-middle"><a href="https://www.berkeley.edu/" target="_blank" rel="noreferrer" aria-label="UC Berkeley" className="media-logo-link inline-flex items-center"><img src="/logos/ucberkeley.png" alt="" className="h-8 w-auto object-contain brightness-0 invert" /></a></span>. Undergrad Researcher @ACE Lab. Previously interning @<span className="media-logo-perspective inline-flex align-middle"><a href="https://www.ycombinator.com/companies/tesseral" target="_blank" rel="noreferrer" aria-label="Tesseral" className="media-logo-link inline-flex items-center"><Image src="/tesserallogo.png" alt="" width={500} height={97} className="h-5 w-auto object-contain" /></a></span>. As seen on:
+            <ul className='media-logo-list list-disc pl-5 mt-2'>
+              <li><a href="https://www.cnn.com/2025/09/27/tech/sillicon-valley-seniors-ai-course" target="_blank" rel="noreferrer" aria-label="CNN" className="media-logo-link inline-flex items-center"><img src="/logos/cnnlogo.webp" alt="CNN" className="h-8 w-auto object-contain brightness-0 invert" /></a></li>
+              <li><a href="https://www.nbcbayarea.com/video/news/local/sf-teen-is-helping-other-students-learn-computer-coding/3953420/" target='_blank' rel="noreferrer" aria-label="NBC Bay Area" className="media-logo-link inline-flex items-center"><img src="/logos/nbcbayarea.webp" alt="NBC Bay Area" className="h-8 w-auto object-contain brightness-0 invert" /></a></li>
+              <li><a href="https://www.ktvu.com/news/teen-teaching-ai-free-grows-program-international-movement" target='_blank' rel="noreferrer" aria-label="KTVU Fox" className="media-logo-link inline-flex items-center"><img src="/logos/foxlogo.webp" alt="KTVU Fox" className="h-8 w-auto object-contain brightness-0 invert" /></a></li>
+              <li><a href="https://dillerteenawards.org/recipient/jacob-shaul/" target='_blank' rel="noreferrer" aria-label="Diller Teen Award Recipient" className="media-logo-link inline-flex items-center"><img src="/logos/dillerlogo.png" alt="Diller Teen Award Recipient" className="h-10 w-auto object-contain brightness-0 invert" /></a></li>
             </ul>
           </h3>
           <div className="flex items-center lg:gap-8 gap-6">
@@ -55,7 +56,7 @@ const HomeClient = () => {
 
 
         <Projects />
-        <div>
+        <div className="mt-8">
           <a href="/projects">
             <button className="w-fit hover:cursor-pointer border-white border lg:px-12 px-8 py-4 hover:bg-lessdarkbg duration-200 ease-in hover:rounded-r-xl lg:text-2xl text-xl">
               Read more
@@ -68,7 +69,7 @@ const HomeClient = () => {
 
 
       <div className="">
-        <Techstack />
+        {/* <Techstack /> */}
 
         {/* <h3 className="text-4xl py-4">Backend:</h3>
         <div className="flex items-center justify-evenly">

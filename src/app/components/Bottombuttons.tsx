@@ -4,18 +4,24 @@ import React, { useState } from 'react'
 import CryptoText from './NoStyleCryptotext';
 
 interface BottombuttonsProps {
-    currentProject: '24live' | 'modetocode' | 'pokemonorsoftware' | 'uhshacks';
+    currentProject: '24live' | 'autoremind' | 'modetocode' | 'pokemonorsoftware' | 'uhshacks';
 }
 
-const projects = [
+const projects: {
+    id: BottombuttonsProps['currentProject']
+    title: string
+    image?: string
+    href: string
+}[] = [
+    { id: 'autoremind', title: 'Autoremind', image: '/autoremind/full.png', href: '/projects/autoremind' },
     { id: 'modetocode', title: 'Mode to Code', image: '/mtc/teachingimg17.jpg', href: '/projects/modetocode' },
     { id: 'uhshacks', title: 'UHS Hacks', image: '/uhshacks/fullimage.jpg', href: '/projects/uhshacks' },
     { id: 'pokemonorsoftware', title: 'Pokémon or Software?', image: '/PSlogo.png', href: '/projects/pokemonorsoftware' },
     { id: '24live', title: '24 Live', image: '/24home.png', href: '/projects/24live' },
-] as const
+]
 
 const Bottombuttons: React.FC<BottombuttonsProps> = ({ currentProject }) => {
-    const otherProjects = projects.filter((project) => project.id !== currentProject)
+    const otherProjects = projects.filter((project) => project.id !== currentProject).slice(0, 3)
     const [hoveredProject, setHoveredProject] = useState<string | null>(null)
 
     return (
@@ -31,18 +37,24 @@ const Bottombuttons: React.FC<BottombuttonsProps> = ({ currentProject }) => {
                             onMouseEnter={() => setHoveredProject(project.id)}
                             onMouseLeave={() => setHoveredProject(null)}
                         >
-                            <img
-                                src={project.image}
-                                alt={project.title}
-                                className='aspect-video w-full rounded-md object-cover transition-opacity duration-200 '
-                            />
+                            {project.image ? (
+                                <img
+                                    src={project.image}
+                                    alt={project.title}
+                                    className='aspect-video w-full rounded-md object-cover transition-opacity duration-200'
+                                />
+                            ) : (
+                                <span className='flex aspect-video w-full items-center justify-center rounded-md bg-darkbg text-sm uppercase tracking-widest text-paleslate'>
+                                    {project.title}
+                                </span>
+                            )}
                             <span className='mt-2 block '>
                                 <CryptoText text={project.title} isActive={hoveredProject === project.id} />
                             </span>
                         </Link>
                     ))}
                 </div>
-                <Link href='/projects' className='mt-6 inline-block underline '>
+                <Link href='/projects' className='mt-6 inline-block underline text-white'>
                     <CryptoText text="All projects" />
                 </Link>
             </div>
