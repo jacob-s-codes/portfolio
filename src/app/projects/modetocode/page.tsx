@@ -41,12 +41,12 @@ const page = () => {
                 </div>
 
                 <div>
-                    <ul className='list-disc list-inside space-y-2'>
-                        <li><a href="https://www.cnn.com/2025/09/27/tech/sillicon-valley-seniors-ai-course" target='_blank' className='underline '><CryptoText text="CNN" /></a></li>
-                        <li><a href="https://www.nbcbayarea.com/video/news/local/sf-teen-is-helping-other-students-learn-computer-coding/3953420/" target='_blank' className='underline '><CryptoText text="NBC Bay Area" /></a></li>
-                        <li><a href="https://dillerteenawards.org/recipient/jacob-shaul/" target='_blank' className='underline '><CryptoText text="Diller Teen Tikkun Olam Award" /></a></li>
+                    <ul className='media-logo-list list-disc list-inside space-y-2'>
+                        <li><a href="https://www.cnn.com/2025/09/27/tech/sillicon-valley-seniors-ai-course" target='_blank' rel='noreferrer' aria-label="CNN" className='media-logo-link inline-flex items-center'><img src="/logos/cnnlogo.webp" alt="CNN" className='h-10 w-auto object-contain brightness-0 invert' /></a></li>
+                        <li><a href="https://www.nbcbayarea.com/video/news/local/sf-teen-is-helping-other-students-learn-computer-coding/3953420/" target='_blank' rel='noreferrer' aria-label="NBC Bay Area" className='media-logo-link inline-flex items-center'><img src="/logos/nbcbayarea.webp" alt="NBC Bay Area" className='h-10 w-auto object-contain brightness-0 invert' /></a></li>
+                        <li><a href="https://dillerteenawards.org/recipient/jacob-shaul/" target='_blank' rel='noreferrer' aria-label="Diller Teen Tikkun Olam Award" className='media-logo-link inline-flex items-center'><img src="/logos/dillerlogo.png" alt="Diller Teen Tikkun Olam Award" className='h-10 w-auto object-contain brightness-0 invert' /></a></li>
                         <li><a href="https://www.sfchronicle.com/college-admissions/article/college-application-university-california-20889356.php" target='_blank' className='underline '><CryptoText text="San Francisco Chronicle" /></a></li>
-                        <li><a href="https://www.ktvu.com/news/teen-teaching-ai-free-grows-program-international-movement" target='_blank' className='underline '><CryptoText text="KTVU Fox" /></a></li>
+                        <li><a href="https://www.ktvu.com/news/teen-teaching-ai-free-grows-program-international-movement" target='_blank' rel='noreferrer' aria-label="KTVU Fox" className='media-logo-link inline-flex items-center'><img src="/logos/foxlogo.webp" alt="KTVU Fox" className='h-12 w-auto object-contain brightness-0 invert' /></a></li>
                     </ul>
                 </div>
                 <div className='py-12'>
