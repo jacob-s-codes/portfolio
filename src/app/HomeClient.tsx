@@ -1,13 +1,14 @@
 import React from 'react'
 import Image from 'next/image'
 import Projects from './components/Projects'
+import MediaFeatureGrid from './components/MediaFeatureGrid'
 import Techstack from './components/Techstack/Techstack'
 import NoStyleCryptotext from './components/NoStyleCryptotext'
 
 const HomeClient = () => {
   return (
     <div className="w-full max-w-7xl  mx-auto lg:px-4 ">
-      <div className="flex lg:flex-row flex-col-reverse lg:items-center items-start justify-between py-8">
+      <div className="relative flex min-h-[calc(100svh-5rem)] lg:flex-row flex-col-reverse lg:items-center items-start lg:justify-between justify-center py-8">
         <div className="flex flex-col items-start gap-6 max-w-2xl">
           <h1 className="lg:text-7xl md:text-6xl text-5xl lg:pt-0 pt-4 uppercase">J<span className="lg:text-6xl md:text-5xl text-4xl">acob</span> S<span className="lg:text-6xl md:text-5xl text-4xl">haul</span></h1>
           {/* <div className="flex items-center justify-between lg:text-xl md:text-lg text-sm font-semibold w-full uppercase">
@@ -46,15 +47,14 @@ const HomeClient = () => {
         <div className="flex w-full lg:justify-end justify-center">
           <img src="/profilepicture.png" alt="Jacob's Avatar" className="lg:w-96 lg:h-96 w-80 h-80 rounded-full border-4 border-white" />
         </div>
+        <div aria-hidden="true" className="pointer-events-none absolute bottom-3 left-1/2 z-10 hidden -translate-x-1/2 text-white md:block">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor" className="h-8 w-8">
+            <path strokeLinecap="round" strokeLinejoin="round" d="m6 9 6 6 6-6" />
+          </svg>
+        </div>
       </div>
 
       <div className="py-16">
-        <div className='pb-4'>
-          <h2 className="lg:text-7xl md:text-6xl text-5xl lg:pt-0 pt-4 uppercase">P<span className="lg:text-6xl md:text-5xl text-4xl">rojects</span></h2>
-        </div>
-
-
-
         <Projects />
         <div className="mt-8">
           <a href="/projects">
@@ -63,6 +63,7 @@ const HomeClient = () => {
             </button>
           </a>
         </div>
+        <MediaFeatureGrid />
       </div>
 
 

@@ -11,7 +11,7 @@ const ProjectsClient = () => {
                 </div>
             </div>
             <div className="max-w-6xl mx-auto mt-12">
-                <Projects />
+                <Projects animated={false} />
                 <ProjectCard
                     image="/PSlogo.png"
                     imageAlt="Pokémon or Software? logo"
