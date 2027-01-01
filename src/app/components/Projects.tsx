@@ -7,7 +7,7 @@ import ProjectCard from './ProjectCard'
 const projectImages = [
     '/autoremind/final.png',
     '/mtc/teachingimg17.jpg',
-    '/uhshacks/fullimage.jpg',
+    '/24home.png',
     '/pors.png',
 ]
 
