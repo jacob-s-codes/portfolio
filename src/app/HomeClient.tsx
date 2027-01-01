@@ -4,6 +4,7 @@ import Projects from './components/Projects'
 import MediaFeatureGrid from './components/MediaFeatureGrid'
 import Techstack from './components/Techstack/Techstack'
 import NoStyleCryptotext from './components/NoStyleCryptotext'
+import CryptoText from './components/NoStyleCryptotext'
 
 const HomeClient = () => {
   return (
@@ -18,7 +19,7 @@ const HomeClient = () => {
             <h2>|</h2>
             <h2>Founder</h2>
           </div> */}
-          <h3 className="lg:text-xl text-base">CS @<span className="media-logo-perspective inline-flex align-middle"><a href="https://www.berkeley.edu/" target="_blank" rel="noreferrer" aria-label="UC Berkeley" className="media-logo-link inline-flex items-center"><img src="/logos/ucberkeley.png" alt="" className="h-8 w-auto object-contain brightness-0 invert" /></a></span>. Undergrad Researcher @ACE Lab. Previously interning @<span className="media-logo-perspective inline-flex align-middle"><a href="https://www.ycombinator.com/companies/tesseral" target="_blank" rel="noreferrer" aria-label="Tesseral" className="media-logo-link inline-flex items-center"><Image src="/tesserallogo.png" alt="" width={500} height={97} className="h-5 w-auto object-contain" /></a></span>. As seen on:
+          <h3 className="lg:text-xl text-base">CS @<a href="https://www.berkeley.edu" target="_blank" className="underline"><CryptoText text="UC Berkeley"></CryptoText></a>. Undergrad Researcher @ACE Lab. Previously interning @<a href="https://www.ycombinator.com/companies/tesseral" className="underline" target="_blank"><CryptoText text="Tesseral"></CryptoText></a>. As seen on:
             <ul className='media-logo-list list-disc pl-5 mt-2'>
               <li><a href="https://www.cnn.com/2025/09/27/tech/sillicon-valley-seniors-ai-course" target="_blank" rel="noreferrer" aria-label="CNN" className="media-logo-link inline-flex items-center"><img src="/logos/cnnlogo.webp" alt="CNN" className="h-8 w-auto object-contain brightness-0 invert" /></a></li>
               <li><a href="https://www.nbcbayarea.com/video/news/local/sf-teen-is-helping-other-students-learn-computer-coding/3953420/" target='_blank' rel="noreferrer" aria-label="NBC Bay Area" className="media-logo-link inline-flex items-center"><img src="/logos/nbcbayarea.webp" alt="NBC Bay Area" className="h-8 w-auto object-contain brightness-0 invert" /></a></li>
